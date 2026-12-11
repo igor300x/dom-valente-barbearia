@@ -98,7 +98,7 @@ export default function HomeDesktop() {
               <span className="font-label text-label-md text-primary uppercase tracking-wider">Menu de serviços</span>
               <h2 className="font-headline text-headline-lg text-on-surface">Cortes em destaque</h2>
             </div>
-            <ButtonLink to="/cortes" variant="outline" className="!rounded !py-gutter-sm">
+            <ButtonLink to="/cortes" className="!min-h-[48px] !px-gutter-md !border-0">
               <span>Ver todos os cortes</span>
               <Icon name="arrow_forward" size={18} />
             </ButtonLink>
