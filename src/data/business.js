@@ -12,7 +12,7 @@ export const BUSINESS = {
   addressLine1: 'Av. Brig. Faria Lima, 2232 — Jardim Paulistano',
   addressLine2: 'São Paulo, SP (ao lado do Shopping Iguatemi)',
   hours: ['Seg a Sex: 09h às 21h', 'Sábado: 09h às 19h'],
-  mapsUrl: 'https://maps.google.com/?q=Av.+Brig.+Faria+Lima,+2232+Sao+Paulo',
+  mapsUrl: 'https://www.google.com/maps/place/Shopping+Center+Iguatemi+S%C3%A3o+Paulo+-+Av.+Brig.+Faria+Lima,+2232+-+Jardim+Paulistano,+S%C3%A3o+Paulo+-+SP,+01451-000/@-23.5769093,-46.6906576,17z/data=!3m1!4b1!4m6!3m5!1s0x94ce576d6dcc234b:0xedbf6c95e0a94f2!8m2!3d-23.5769093!4d-46.6880827!16s%2Fg%2F11c2hfm6cq?entry=ttu&g_ep=EgoyMDI2MTIwOS4wIKXMDSoASAFQAw%3D%3D',
 }
 
 // Logo e imagens vindas do design (Stitch).

@@ -119,7 +119,7 @@ export default function Footer() {
             <div className="h-28 rounded bg-surface-container-high border border-outline-variant flex items-center justify-center">
               <div className="flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-surface border border-primary text-on-surface">
                 <Icon name="location_on" size={18} className="text-primary" />
-                <span className="font-label text-label-sm">{BUSINESS.addressLine1}</span>
+                <span className="font-label text-label-sm">Dom Valente · Iguatemi</span>
               </div>
             </div>
           </div>
