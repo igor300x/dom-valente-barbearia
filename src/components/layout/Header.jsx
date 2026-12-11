@@ -51,10 +51,10 @@ export default function Header() {
 
         <div className="flex shrink-0 items-center gap-2">
           {/* Celular: botão curto "Agendar". Desktop: "Agendar horário" (como no design do Stitch). */}
-          <ButtonLink to="/agendar" className={`${isHome ? 'hidden' : 'md:hidden'} booking-style-button`}>
+          <ButtonLink to="/agendar" className={`${isHome ? 'hidden' : 'md:hidden'} header-booking-button`}>
             Agendar
           </ButtonLink>
-          <ButtonLink to="/agendar" className="booking-style-button hidden md:inline-flex">
+          <ButtonLink to="/agendar" className="header-booking-button hidden md:inline-flex">
             <Icon name="calendar_month" size={isHome ? 21 : 18} />
             Agendar horário
           </ButtonLink>

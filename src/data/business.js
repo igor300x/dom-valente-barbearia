@@ -9,7 +9,6 @@ export const BUSINESS = {
   whatsappNumber: '5511984723190',
   whatsappLabel: '+55 11 98472-3190',
   instagram: '@domvalente.barbearia',
-  instagramUrl: 'https://instagram.com/',
   addressLine1: 'Av. Brig. Faria Lima, 2232 — Jardim Paulistano',
   addressLine2: 'São Paulo, SP (ao lado do Shopping Iguatemi)',
   hours: ['Seg a Sex: 09h às 21h', 'Sábado: 09h às 19h'],

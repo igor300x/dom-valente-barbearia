@@ -305,7 +305,7 @@
     font-weight: 600;
   }
 
-  .booking-style-button.btn-site-primary {
+  .header-booking-button.btn-site-primary {
     min-height: 44px;
     gap: 8px;
     padding: 0 20px;
@@ -322,7 +322,7 @@
     white-space: nowrap;
   }
 
-  .booking-style-button.btn-site-primary:hover:not(:disabled) {
+  .header-booking-button.btn-site-primary:hover:not(:disabled) {
     box-shadow: 0 8px 28px rgba(218, 164, 53, 0.5), inset 0 1px 1px rgba(255, 255, 255, 0.65);
   }
 
@@ -625,7 +625,7 @@
     box-shadow: 0 2px 0 #795902, 0 4px 10px rgba(0, 0, 0, 0.5), inset 0 1px 0 rgba(255, 255, 255, 0.5);
   }
 
-  .btn-site-primary.btn-3d-primary:not(.home-action-primary):not(.booking-style-button) {
+  .btn-site-primary.btn-3d-primary:not(.home-action-primary):not(.header-booking-button) {
     min-height: 44px;
     gap: 8px;
     padding: 0 20px;
@@ -641,7 +641,7 @@
     text-shadow: none;
   }
 
-  .btn-site-primary.btn-3d-primary:not(.home-action-primary):not(.booking-style-button):disabled {
+  .btn-site-primary.btn-3d-primary:not(.home-action-primary):not(.header-booking-button):disabled {
     color: #b8c3d9;
     background-color: #1b2d4f;
     background-image: none;
@@ -649,26 +649,26 @@
     opacity: 0.5;
   }
 
-  .btn-site-primary.btn-3d-primary:not(.home-action-primary):not(.booking-style-button):hover:not(:disabled) {
+  .btn-site-primary.btn-3d-primary:not(.home-action-primary):not(.header-booking-button):hover:not(:disabled) {
     transform: translateY(-2px);
     filter: none;
     box-shadow: 0 8px 28px rgba(218, 164, 53, 0.5), inset 0 1px 1px rgba(255, 255, 255, 0.65);
   }
 
-  .btn-site-primary.btn-3d-primary:not(.home-action-primary):not(.booking-style-button):active:not(:disabled) {
+  .btn-site-primary.btn-3d-primary:not(.home-action-primary):not(.header-booking-button):active:not(:disabled) {
     transform: scale(0.98);
     box-shadow: 0 2px 10px rgba(218, 164, 53, 0.3), inset 0 1px 2px rgba(0, 0, 0, 0.16);
   }
 
   @media (max-width: 767px) {
-    .booking-style-button.btn-site-primary {
+    .header-booking-button.btn-site-primary {
       min-height: 40px;
       gap: 6px;
       padding: 0 10px;
       font-size: 13px;
     }
 
-    .btn-site-primary.btn-3d-primary:not(.home-action-primary):not(.booking-style-button) {
+    .btn-site-primary.btn-3d-primary:not(.home-action-primary):not(.header-booking-button) {
       min-height: 58px;
       gap: 12px;
       padding: 0 20px;

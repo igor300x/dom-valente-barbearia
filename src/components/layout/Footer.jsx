@@ -23,17 +23,9 @@ function FooterMobile({ year }) {
         <p>Av. Brig. Faria Lima, 2232 — Jardim Paulistano, SP</p>
         <p>Seg a Sex: 09h–21h · Sáb: 09h–19h</p>
       </div>
-      <div className="flex flex-wrap items-center gap-gutter-md">
+      <div className="flex flex-wrap gap-gutter-sm">
         <ExternalButtonLink href={buildWhatsAppLink()} variant="whatsapp" className="!border-0">
           <Icon name="chat" size={18} /> {BUSINESS.whatsappLabel}
-        </ExternalButtonLink>
-        <ExternalButtonLink
-          href={BUSINESS.instagramUrl}
-          variant="outline"
-          className="!border-0 !bg-transparent !text-primary !shadow-none"
-        >
-          <Icon name="photo_camera" size={18} />
-          <span>{BUSINESS.instagram}</span>
         </ExternalButtonLink>
         <ButtonLink
           to="/sobre"
@@ -60,16 +52,12 @@ export default function Footer() {
         <div className="md:col-span-4 flex flex-col gap-gutter-md">
           <BrandLogo />
           <p className="font-body text-body-md text-on-surface-variant italic">&quot;{BUSINESS.slogan}&quot;</p>
-          <div className="flex flex-wrap items-center gap-gutter-md pt-gutter-xs">
+          <div className="flex flex-wrap items-center gap-gutter-sm pt-gutter-xs">
             <ExternalButtonLink href={buildWhatsAppLink()} variant="whatsapp" className="!border-0">
               <Icon name="chat" size={18} />
               <span>{BUSINESS.whatsappLabel}</span>
             </ExternalButtonLink>
-            <ExternalButtonLink
-              href={BUSINESS.instagramUrl}
-              variant="outline"
-              className="!border-0 !bg-transparent !text-primary !shadow-none"
-            >
+            <ExternalButtonLink href="https://instagram.com/domvalente.barbearia" variant="outline">
               <Icon name="photo_camera" size={18} />
               <span>{BUSINESS.instagram}</span>
             </ExternalButtonLink>

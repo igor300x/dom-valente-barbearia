@@ -1,104 +1,50 @@
-# Barbearia Dom Valente
+# Barbearia Dom Valente — site em React (Vite)
 
-Site responsivo para a Barbearia Dom Valente, com catálogo de serviços, agendamento online e contato direto pelo WhatsApp.
+Projeto de estudo: site de barbearia com catálogo, agendamento em 5 etapas, confirmação via WhatsApp e chatbot.
+Todo o código tem comentários simples explicando **o que cada trecho faz** e **qual conceito de React ele usa**.
 
-<p align="center">
-  <a href="https://dom-valente-barbearia.vercel.app/">
-    <strong>Acessar o site publicado</strong>
-  </a>
-</p>
-
-<p align="center">
-  <a href="#sobre-o-projeto">Sobre o projeto</a> |
-  <a href="#tecnologias">Tecnologias</a> |
-  <a href="#telas">Telas</a> |
-  <a href="#como-executar">Como executar</a> |
-  <a href="#estrutura">Estrutura</a>
-</p>
-
-## Sobre o projeto
-
-A aplicação apresenta a barbearia, seus profissionais e serviços em uma experiência visual inspirada em um lounge clássico, com navegação adaptada para desktop e dispositivos móveis.
-
-Entre os principais recursos:
-
-- Catálogo de cortes, barba e combos, com filtros e detalhes dos serviços.
-- Agendamento guiado para escolher serviço, data, horário e informar os dados do cliente.
-- Resumo do agendamento e confirmação pelo WhatsApp.
-- Chatbot com respostas para dúvidas frequentes.
-- Páginas de apresentação da barbearia, da equipe e de informações para contato.
-
-## Tecnologias
-
-- React 18
-- React Router 6
-- Vite 5
-- Tailwind CSS 3
-- PostCSS e Autoprefixer
-- JavaScript (ES modules)
-- Vercel para hospedagem e deploy
-
-## Telas
-
-As imagens abaixo mostram a página inicial em diferentes tamanhos de tela.
-
-<table>
-  <tr>
-    <th>Desktop</th>
-    <th>Mobile</th>
-  </tr>
-  <tr>
-    <td>
-      <img src="docs/screenshots/desktop.png" alt="Página inicial da Barbearia Dom Valente em desktop" width="100%" />
-    </td>
-    <td>
-      <img src="docs/screenshots/mobile.png" alt="Página inicial da Barbearia Dom Valente em um celular" width="260" />
-    </td>
-  </tr>
-</table>
-
-## Como executar
-
-É necessário ter Node.js 18 ou superior instalado.
+## Como rodar
 
 ```bash
-# Clone o repositório
-git clone https://github.com/igor300x/dom-valente-barbearia.git
-cd dom-valente-barbearia
-
-# Instale as dependências
-npm ci
-
-# Inicie o servidor local
-npm run dev
+npm install     # instala as dependências (só na primeira vez)
+npm run dev     # abre o site em http://localhost:5173
+npm run build   # gera a versão final na pasta dist
 ```
 
-O Vite informa no terminal o endereço local, normalmente `http://localhost:5173`.
+## Estrutura de pastas
 
-Para validar ou pré-visualizar a versão de produção:
-
-```bash
-npm run build
-npm run preview
 ```
-
-## Estrutura
-
-```text
 src/
-├── components/   Componentes de layout, catálogo, agendamento e chatbot
-├── context/      Estado compartilhado do agendamento
-├── data/         Informações do negócio, serviços, equipe e FAQ
-├── hooks/        Hooks reutilizáveis
-├── pages/        Páginas e rotas da aplicação
-└── utils/        Formatação, agenda e links de WhatsApp
-public/images/    Imagens e favicon
+  data/        dados puros (serviços, equipe, FAQ, negócio)
+  utils/       funções puras (formatar preço, calendário, link do WhatsApp)
+  context/     BookingContext: passa o agendamento de uma página para outra
+  hooks/       hooks personalizados (useScrollToTop)
+  components/  peças reutilizáveis (ui, layout, catalog, booking, chatbot)
+  pages/       uma página por rota (Home, Catálogo, Agendar, Confirmação, Sobre, 404)
+  App.jsx      tabela de rotas
+  main.jsx     ponto de entrada
 ```
 
-## Deploy
+## Onde ver cada conceito de React
 
-O site está publicado em [dom-valente-barbearia.vercel.app](https://dom-valente-barbearia.vercel.app/). As rotas da aplicação são direcionadas ao app pelo arquivo `vercel.json`.
+| Conceito | Onde olhar |
+| --- | --- |
+| Componentes e props | `components/ui/Button.jsx`, `ServiceCard.jsx` |
+| `children` e composição | `Button.jsx`, `Layout.jsx` |
+| `useState` | `pages/BookingPage.jsx`, `Header.jsx` |
+| `useEffect` (com limpeza) | `ServiceModal.jsx`, `hooks/useScrollToTop.js` |
+| `useRef` | `chatbot/Chatbot.jsx` |
+| Context API | `context/BookingContext.jsx` |
+| Hook personalizado | `useBooking`, `useScrollToTop` |
+| Listas com `.map()` e `key` | `HomePage.jsx`, `AboutPage.jsx` |
+| Renderização condicional | `BookingPage.jsx`, `TimeStep.jsx` |
+| Formulário controlado | `booking/ClientStep.jsx` |
+| Estado derivado | `BookingPage.jsx` (total, duração), `CatalogPage.jsx` (filtro) |
+| Levantar estado (lifting state up) | `booking/*Step.jsx` + `BookingPage.jsx` |
+| Rotas (react-router) | `App.jsx`, `Header.jsx` (NavLink), `BookingPage.jsx` (`?service=`) |
 
-## Criado por
+## Personalizando
 
-[Igor Jorge](https://github.com/igor300x)
+- Telefone, endereço e horários: `src/data/business.js`
+- Serviços e preços: `src/data/services.js`
+- Cores e fontes: `tailwind.config.js`
