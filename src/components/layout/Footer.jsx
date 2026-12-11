@@ -23,14 +23,14 @@ function FooterMobile({ year }) {
         <p>Av. Brig. Faria Lima, 2232 — Jardim Paulistano, SP</p>
         <p>Seg a Sex: 09h–21h · Sáb: 09h–19h</p>
       </div>
-      <div className="flex flex-wrap gap-gutter-sm">
-        <ExternalButtonLink href={buildWhatsAppLink()} variant="whatsapp" className="!border-0 !min-h-[48px] !px-gutter-md">
+      <div className="flex flex-col items-start gap-gutter-md">
+        <ExternalButtonLink href={buildWhatsAppLink()} variant="whatsapp" className="!border-0 !w-fit !min-h-[48px] !px-gutter-sm">
           <Icon name="chat" size={18} /> {BUSINESS.whatsappLabel}
         </ExternalButtonLink>
         <ExternalButtonLink
           href="https://instagram.com/domvalente.barbearia"
-          variant="primary"
-          className="!border-0 !min-h-[48px] !px-gutter-md"
+          variant="outline"
+          className="!w-fit !border-0 !bg-transparent !bg-none !shadow-none !text-primary !min-h-[48px] !px-gutter-sm"
         >
           <Icon name="photo_camera" size={18} />
           <span>{BUSINESS.instagram}</span>
@@ -60,15 +60,15 @@ export default function Footer() {
         <div className="md:col-span-4 flex flex-col gap-gutter-md">
           <BrandLogo />
           <p className="font-body text-body-md text-on-surface-variant italic">&quot;{BUSINESS.slogan}&quot;</p>
-          <div className="flex flex-wrap items-center gap-gutter-sm pt-gutter-xs">
-            <ExternalButtonLink href={buildWhatsAppLink()} variant="whatsapp" className="!border-0 !min-h-[48px] !px-gutter-md">
+          <div className="flex flex-col items-start gap-gutter-md pt-gutter-xs">
+            <ExternalButtonLink href={buildWhatsAppLink()} variant="whatsapp" className="!border-0 !w-fit !min-h-[48px] !px-gutter-sm">
               <Icon name="chat" size={18} />
               <span>{BUSINESS.whatsappLabel}</span>
             </ExternalButtonLink>
             <ExternalButtonLink
               href="https://instagram.com/domvalente.barbearia"
-              variant="primary"
-              className="!border-0 !min-h-[48px] !px-gutter-md"
+              variant="outline"
+              className="!w-fit !border-0 !bg-transparent !bg-none !shadow-none !text-primary !min-h-[48px] !px-gutter-sm"
             >
               <Icon name="photo_camera" size={18} />
               <span>{BUSINESS.instagram}</span>
