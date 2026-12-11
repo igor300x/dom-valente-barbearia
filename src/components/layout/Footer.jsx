@@ -28,9 +28,9 @@ function FooterMobile({ year }) {
           <Icon name="chat" size={18} /> {BUSINESS.whatsappLabel}
         </ExternalButtonLink>
         <ExternalButtonLink
-          href="https://instagram.com/domvalente.barbearia"
+          href="https://instagram.com"
           variant="outline"
-          className="!w-fit !border-0 !bg-transparent !bg-none !shadow-none !text-primary !min-h-[48px] !px-gutter-sm"
+          className="!w-fit !border-0 !bg-[rgba(33,39,48,0.72)] !bg-none !shadow-none !text-primary !min-h-[48px] !px-gutter-sm"
         >
           <Icon name="photo_camera" size={18} />
           <span>{BUSINESS.instagram}</span>
@@ -66,9 +66,9 @@ export default function Footer() {
               <span>{BUSINESS.whatsappLabel}</span>
             </ExternalButtonLink>
             <ExternalButtonLink
-              href="https://instagram.com/domvalente.barbearia"
+              href="https://instagram.com"
               variant="outline"
-              className="!w-fit !border-0 !bg-transparent !bg-none !shadow-none !text-primary !min-h-[48px] !px-gutter-sm"
+              className="!w-fit !border-0 !bg-[rgba(33,39,48,0.72)] !bg-none !shadow-none !text-primary !min-h-[48px] !px-gutter-sm"
             >
               <Icon name="photo_camera" size={18} />
               <span>{BUSINESS.instagram}</span>
