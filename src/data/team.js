@@ -6,21 +6,21 @@ export const TEAM = [
     shortRole: 'Master Barber · Visagismo', // versão curta do cargo, usada no mobile
     role: 'Master Barber · Visagismo & Tesoura',
     bio: '12 anos de experiência em cortes clássicos e consultoria de estilo masculino.',
-    img: 'https://lh3.googleusercontent.com/aida/ALJJyrBIjIIgxCvWBll2IlYCyQsogKf3IKRxlb-BbaZJzsiOw7aaktl7y5A82n9AJr1Vc42yVDE4BZhNo0Wq2UJD2r1KbjqSM2vuGPxSFHYhTChEqTiOpYQFmLUHZwuhtzp23pRUGFj0lIKUitlleLd95Uz9Au_kkxYuz6jDc52t0JBpuKjSjuG_KwyglrACnFADvNzrALdCquPOmHD_39_bYR8nnYG9Mb_pjSGVcvMfc5p-CEqQ0QWlq90',
+    img: '/images/equipe-rafael-mendes.png',
   },
   {
     name: 'Lucas Almeida',
     shortRole: 'Degradê & Navalhado', // versão curta do cargo, usada no mobile
     role: 'Especialista em Degradê & Navalhado',
     bio: 'Referência em transições limpas, fade zero e texturização moderna.',
-    img: 'https://lh3.googleusercontent.com/aida/ALJJyrD2xkQlqEuPNbaLuvIv8KWY7IH6KCIHkFhACx99UPb1SwHkOzzq3ugU7VFEezsUlX5cZitci6bWmlZlLEc5w8j1m2-odxmmOXoPjHt6qTR24cUXkZp78Lqx0moFnVhmLp1qG0xNNTJ8CttuCSEdnMDSLebJoG_agqzLOLglO5Zdok8PZkjF7AGB1qn-dystbQI6EPRBIQM9lS5tVLGnqecPpL6DYUPMB74B1v9YJaeXWgZ4LY91',
+    img: '/images/equipe-lucas-almeida.png',
   },
   {
     name: 'Thiago Costa',
     shortRole: 'Barba & Toalha Quente', // versão curta do cargo, usada no mobile
     role: 'Barba Tradicional & Toalha Quente',
     bio: 'Especialista em desenho de barba na navalha e cuidados com a pele.',
-    img: 'https://lh3.googleusercontent.com/aida/ALJJyrCM1_3GcK9qJgOGnzdE2OYNFu4B1vN6B_gAv-ciX4swhizyciwggw8dCqgDvWLTTdMrUxIAnRhtbqLxsO4YvJxz3hE4_V0HEBO0KJ7u88C-bGNrGXAzbF_v5mAuSVWGiQlsIV9Cf_ieiH3ZEKkkH-v-6RuGqyURgS1o-K2k5eLsKn02aN1X2VCMLBoL3_Yss4Ft0wc4p1VEkWQbsJ-EdJhpJAtChY1Axajcb9Wg5VcpZil2hkp5ElXX',
+    img: '/images/equipe-thiago-costa.png',
   },
 ]
 

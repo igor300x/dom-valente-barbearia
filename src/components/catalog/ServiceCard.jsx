@@ -3,7 +3,6 @@
 
 import { formatPrice } from '../../utils/format'
 import { ButtonLink } from '../ui/Button'
-import SmartImage from '../ui/SmartImage'
 
 export default function ServiceCard({ service, onOpenDetails, variant = 'catalog' }) {
   const isFeatured = variant === 'featured'
@@ -11,7 +10,7 @@ export default function ServiceCard({ service, onOpenDetails, variant = 'catalog
 
   // Cada variante muda só o que é diferente no design do Stitch.
   const titleClass = isFeatured ? 'text-title-lg' : 'text-title-md'
-  const imageClass = isFeatured ? 'h-44' : 'h-36 md:h-44'
+  const imageClass = isFeatured ? 'h-48' : 'h-40 md:h-48'
   const subtitle = isFeatured ? `${service.duration} min · ${service.tag}` : `${service.duration} min`
   const description = isFeatured ? service.highlight : service.short
 
@@ -19,11 +18,11 @@ export default function ServiceCard({ service, onOpenDetails, variant = 'catalog
     <article className="site-surface-card site-service-card flex flex-col justify-between gap-gutter-md p-gutter-md h-full">
       <div className={`group flex flex-col ${isFeatured ? 'gap-gutter-md' : 'gap-gutter-sm'} ${isClickable ? 'cursor-pointer' : ''}`} onClick={isClickable ? () => onOpenDetails(service) : undefined}>
         <div className={`overflow-hidden rounded ${imageClass}`}>
-          <SmartImage
-            src={service.img}
+          <img
+            src={`${service.img}?v=20261211`}
             alt={service.name}
-            fallbackIcon="content_cut"
-            className="service-photo-hover w-full h-full object-cover"
+            className="service-photo-hover w-full h-full object-cover object-[center_top]"
+            loading="eager"
           />
         </div>
         <header className="flex flex-col gap-gutter-xs">

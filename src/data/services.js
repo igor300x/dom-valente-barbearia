@@ -12,7 +12,7 @@ export const SERVICES = [
     highlight: 'Caimento natural e acabamento preciso com pomada matte.', // descrição curta usada nos cards em destaque da Home
     short: 'Tesoura e caimento natural com finalização matte.',
     full: 'Corte executado majoritariamente na tesoura respeitando o caimento natural dos fios, com lavagem relaxante, secagem dirigida e finalização com pomada matte.',
-    img: 'https://lh3.googleusercontent.com/aida/ALJJyrAxBFIQI_zNkPUAfoRVImRvPzeFdZiu4MckxynP2QKVTcaIcHP2fNwSatdy0o_UHH2CJwZ8kVyWXaJ0-bFZQOVziwtdd6AQf_jRb6SzD1e9n4HQvgE2YVNdxa9nV5HLr606l2k9mEAL2yN-H1-b5Fgxtuz-3yAtEYn8S_sw_bJnJxK8QU2NaZN9qppIv8r-Ji-MdicR55AKIHSWjHkyBksq7U9NB6IpeMZD1Zg6bVllG701lqyz7A',
+    img: '/images/corte-classico-masculino.png',
   },
   {
     id: 'fade',
@@ -24,7 +24,7 @@ export const SERVICES = [
     highlight: 'Transição milimétrica nas laterais com topo texturizado.', // descrição curta usada nos cards em destaque da Home
     short: 'Transição suave nas laterais com máquina e navalha.',
     full: 'Degradê de alta precisão (low, mid ou high fade) com transição limpa, topo texturizado e acabamento perfeito na nuca.',
-    img: 'https://lh3.googleusercontent.com/aida/ALJJyrB418PjP4fYec6jupVVkL4pEWL76uawn1FZxptrj9T_uXLVvvWBMZM-NSwMJOWJ3r7lY_g27MXUn14xFM0JIfgJoWPBQEwgUwUqztzg7CtjG-vgZNqksuSwiPxwznIZuQjSvwIKY-m57v21IC0QS-PT1Ak970NDdNoNMDJP6OPYYv1rIED1AhetT8V25VKqVBLxjCadCp3cs4uI_8cplWzS_RQyr_GiU0o778kZlOoI2ddM',
+    img: '/images/degrade-fade-masculino.png',
   },
   {
     id: 'social',
@@ -36,7 +36,7 @@ export const SERVICES = [
     highlight: 'Visual alinhado e discreto para o dia a dia.', // descrição curta usada nos cards em destaque da Home
     short: 'Visual alinhado e discreto para o dia a dia executivo.',
     full: 'Corte clássico executivo com laterais aparadas na medida certa e divisão limpa, ideal para quem busca praticidade e elegância.',
-    img: 'https://lh3.googleusercontent.com/aida/ALJJyrDbL-Vny31N_o_CB7ZIENZT2SN2qmbIpK-in9bZnXOPCZcstKpOUU_dRowcPjnwTm3fzEfGblqs9677hzzYTRHvJGchN0OJUxIuIxP-UHirOZeknwJ9ghGp_TKB_Ad2gK7z4mc7gUa-z2CHgfQkU5pqT2MM9gZD2EdPcvpH2G5-kZeQiA1R7zFtoByx0moEWy2vbJyqN3pwPN3yYleKuJjeOiRFdZGUtwrNCG2o7lc2oh96FQ',
+    img: '/images/corte-social-masculino.png',
   },
   {
     id: 'navalhado',
@@ -48,7 +48,7 @@ export const SERVICES = [
     highlight: 'Contornos marcados com degradê zero.', // descrição curta usada nos cards em destaque da Home
     short: 'Contornos marcados na navalha com degradê zero.',
     full: 'Fade iniciado na navalha para contraste limpo e durabilidade prolongada, finalizado com loção pós-barba calmante.',
-    img: 'https://lh3.googleusercontent.com/aida/ALJJyrDK6fuFzW61UUrcTDsjrJTDpl7EwASoMjoYX58E3lBV2tYnUMciEXNtSMo5rDMJhH1Py2f3xBtJgfnujrVwbRzKnGPR5rPmi8rXgfdI59dHKB1bI9PBJ2RfSoIhcU4yv4bXkCvh9gQEiMHpLZ3gFMePkV2tNfYefscTLpyAMRvzWdCjwzyilU3GhVk_aINGeKyijQzOUaL4itrYoHDP8GxdU6UP_l1u9eWmNRPzIT_HpYEVPU8TBdM',
+    img: '/images/corte-navalhado-masculino.png',
   },
   {
     id: 'combo',
@@ -60,7 +60,7 @@ export const SERVICES = [
     highlight: 'Corte sob medida aliado ao ritual de toalha quente na barba.', // descrição curta usada nos cards em destaque da Home
     short: 'Experiência completa de cabelo e barba com toalha quente.',
     full: 'Nosso combo mais procurado: corte personalizado + barba tradicional com ritual de toalha quente, esfoliação suave e óleo hidratante.',
-    img: 'https://lh3.googleusercontent.com/aida/ALJJyrDzk3KLr8EFqXDfaRdi8a-mOr-bVB1T8wMOII9iJ4RuRK_p0FIH9AtbqDWiMCkou3wcN4IeFSgoz_hjIdDiGD_jiI_EHwP4WJFFFPRWQFYvyI-VDfHQ6xcB1Q76Adjiq9trjj6ZroROniPH173zCqKBbPcYUkkLPaONwPlfWIQ33Z1Ba14blcKel2i6D2LXHA_7ruOo4_GPJz3mziF0c2zXfPhi8v76WBJr8LeuzpBaWknahA',
+    img: '/images/corte-e-barba-masculino.png',
   },
   {
     id: 'barba',
@@ -72,7 +72,7 @@ export const SERVICES = [
     highlight: 'Alinhamento na navalha, vapor quente e hidratação com óleo.', // descrição curta usada nos cards em destaque da Home
     short: 'Modelagem na navalha, vapor quente e óleos essenciais.',
     full: 'Desenho e alinhamento da barba com toalha quente aromática, espuma cremosa, navalha de precisão e balm hidratante.',
-    img: 'https://lh3.googleusercontent.com/aida/ALJJyrCTsxk0EkNvo649h9R7q6bSul4DOZkZuTE84VZeUVpRaJGQLHS_Sbira0zG2QPb4TACWbWVO6bm0BAVy0EQx9fmqbJst7bBsbtyRkYHblj3mZeZ7skTNWXdA53JVONC2BKr5u4pqag3oM4htL_oNyPWOLofsJu83ndoXCCWj0dXkYoX0m1SS8J0N8k2GTO_k8iodWYXB7VDlSTPfqmcG4VcP0xCvxmTWtIlDxhXFOPY-DqUnw',
+    img: '/images/barba-completa-masculina.png',
   },
   {
     id: 'pezinho',
@@ -84,7 +84,7 @@ export const SERVICES = [
     highlight: 'Manutenção rápida de nuca e costeletas.', // descrição curta usada nos cards em destaque da Home
     short: 'Manutenção rápida de contornos de nuca e costeletas.',
     full: 'Serviço expresso para manter o alinhamento do contorno entre um corte e outro, com acabamento na navalha.',
-    img: 'https://lh3.googleusercontent.com/aida/ALJJyrA8nNTanselmtBBqkyz0Rzap8eTlZBQzJgYCIO-thbPHmcu7wxQ-A6IZ8GLqNfP3IP5LtrujS-nF8D7E0cQWlW1POSYWBfacNuFN54WRpIlLT2kfwCRZ_hCd2tYr3IIpaMHFF2RM4rRuv9hzwgAsGcav_mjtkiJTUoYblFBt_4eNwEaxAgG6mHtvIH2v2K7_qgH5x43RliE0mAxkLwMNgJNoEHj2_PIP8iLoQuASprZTabWCmI',
+    img: '/images/pezinho-acabamento-masculino.png',
   },
   {
     id: 'platinado',
@@ -96,7 +96,7 @@ export const SERVICES = [
     highlight: 'Descoloração controlada com tratamento reconstrutor.', // descrição curta usada nos cards em destaque da Home
     short: 'Descoloração controlada com tratamento reconstrutor.',
     full: 'Processo cuidadoso de platinado ou camuflagem de fios brancos com proteção capilar, matização e corte incluso.',
-    img: 'https://lh3.googleusercontent.com/aida/ALJJyrBW9lvLqx0YNTPKzy0Wlx3aKFog5cuEIZf5Px-9Q6acywCyONr72S3TXjIBdfHqpEtbmWT6Ax3WhJ0FddrDoKlOr5_xrSls-oL8-vFbUJSL9UD0LydlAbpjdcv0-e3ziA-ePMHwc7bAbg9RWukdIJB9eoxJYcN3YPpZBTTIhm3qdcWYXpsTQf2fYhHvBs6046pfOwTIIexPoTzK1rD_MllThtFMQ9xfrI5yOtcKXcGWIO8eSTM3q-0',
+    img: '/images/coloracao-masculina.png',
   },
 ]
 

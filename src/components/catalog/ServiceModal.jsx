@@ -4,7 +4,6 @@
 import { useEffect } from 'react'
 import { formatPrice } from '../../utils/format'
 import Icon from '../ui/Icon'
-import SmartImage from '../ui/SmartImage'
 import { ButtonLink } from '../ui/Button'
 
 export default function ServiceModal({ service, onClose }) {
@@ -28,8 +27,8 @@ export default function ServiceModal({ service, onClose }) {
     <div className="service-modal-backdrop fixed inset-0 z-50 flex items-center justify-center p-gutter-md" role="dialog" aria-modal="true" aria-labelledby="modal-title" onClick={onClose}>
       {/* stopPropagation impede que o clique DENTRO do modal "suba" e feche a janela. */}
       <div className="service-modal-card w-full max-w-lg overflow-hidden flex flex-col" onClick={(event) => event.stopPropagation()}>
-        <div className="relative h-60">
-          <SmartImage src={service.img} alt={service.name} className="w-full h-full object-cover" />
+        <div className="relative h-64">
+          <img src={`${service.img}?v=20261211`} alt={service.name} className="w-full h-full object-cover object-[center_top]" />
           <button type="button" onClick={onClose} aria-label="Fechar detalhes" className="absolute top-3 right-3 w-[44px] h-[44px] rounded-full bg-surface/90 border border-outline-variant text-on-surface inline-flex items-center justify-center hover:border-primary">
             <Icon name="close" size={20} />
           </button>
